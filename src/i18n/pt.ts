@@ -70,19 +70,19 @@ export const pt: Translations = {
   projects: {
     title: 'PROJETOS',
     featured: 'DESTAQUE',
-    repo: 'REPO',
-    live: 'LIVE',
+    repo: 'REPOSITÓRIO',
+    live: 'DEMO',
     items: [
       {
-        title: 'Portfolio — SPA Brutalista',
-        description: 'Portfolio pessoal construído com React, TypeScript & Vite. Design system brutalista com efeitos glitch, noise overlays e tipografia crua.',
+        title: 'Portfolio Pessoal',
+        description: 'Website portfolio desenvolvido com React, TypeScript e Vite. Interface moderna com design system customizado, animações e tipografia estilizada.',
         technologies: ['React', 'TypeScript', 'Vite', 'CSS Modules', 'GSAP'],
-        repoUrl: 'https://github.com/madebyallanbahr',
+        repoUrl: 'https://github.com/madebyallanbahr/portfolio',
         featured: true,
       },
       {
-        title: 'Exercícios JS',
-        description: 'Coleção de exercícios JavaScript para aprendizado e evolução em JS. Cobre fundamentos, manipulação de DOM e pensamento algorítmico.',
+        title: 'Exercícios JavaScript',
+        description: 'Repositório de exercícios práticos em JavaScript abrangendo fundamentos da linguagem, manipulação de DOM e lógica de programação.',
         technologies: ['JavaScript'],
         repoUrl: 'https://github.com/madebyallanbahr/exercises-js',
       },
@@ -114,13 +114,13 @@ export const pt: Translations = {
     email: 'EMAIL',
   },
   footer: {
-    builtWith: 'FEITO COM RAIVA & REACT',
+    builtWith: 'DESENVOLVIDO COM REACT & TYPESCRIPT',
   },
   marquees: {
-    about: 'SOBRE * SOFTWARE DEVELOPER * SECURITY CHAMPION * BACKEND',
-    experience: 'EXPERIÊNCIA * CARREIRA * TRABALHO * MELHOR ENVIO',
-    projects: 'PROJETOS * CÓDIGO * CONSTRUIR * ENTREGAR',
-    education: 'EDUCAÇÃO * APRENDIZADO * CRESCIMENTO * CONHECIMENTO',
-    contact: 'VAMOS CONSTRUIR ALGO * ENTRE EM CONTATO * ME CONTRATE',
+    about: 'SOBRE * SOFTWARE DEVELOPER * SECURITY CHAMPION * BACK-END',
+    experience: 'EXPERIÊNCIA * TRAJETÓRIA * CARREIRA * MELHOR ENVIO',
+    projects: 'PROJETOS * DESENVOLVIMENTO * SOLUÇÕES * CÓDIGO',
+    education: 'FORMAÇÃO * CERTIFICAÇÕES * APRENDIZADO CONTÍNUO',
+    contact: 'ENTRE EM CONTATO * OPORTUNIDADES * COLABORAÇÃO',
   },
 }

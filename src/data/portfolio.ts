@@ -101,15 +101,15 @@ export const experiences: Experience[] = [
 
 export const projects: Project[] = [
   {
-    title: 'Portfolio — Brutalist SPA',
-    description: 'Personal portfolio built with React, TypeScript & Vite. Brutalist design system with glitch effects, noise overlays, and raw typography.',
+    title: 'Personal Portfolio',
+    description: 'Portfolio website built with React, TypeScript and Vite. Custom design system with modern animations and stylized typography.',
     technologies: ['React', 'TypeScript', 'Vite', 'CSS Modules', 'GSAP'],
-    repoUrl: 'https://github.com/madebyallanbahr',
+    repoUrl: 'https://github.com/madebyallanbahr/portfolio',
     featured: true,
   },
   {
-    title: 'Exercises JS',
-    description: 'Collection of JavaScript exercises for learning and leveling up JS skills. Covers fundamentals, DOM manipulation, and algorithmic thinking.',
+    title: 'JavaScript Exercises',
+    description: 'A collection of practical JavaScript exercises covering language fundamentals, DOM manipulation, and programming logic.',
     technologies: ['JavaScript'],
     repoUrl: 'https://github.com/madebyallanbahr/exercises-js',
   },

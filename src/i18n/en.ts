@@ -70,19 +70,19 @@ export const en: Translations = {
   projects: {
     title: 'PROJECTS',
     featured: 'FEATURED',
-    repo: 'REPO',
-    live: 'LIVE',
+    repo: 'REPOSITORY',
+    live: 'DEMO',
     items: [
       {
-        title: 'Portfolio — Brutalist SPA',
-        description: 'Personal portfolio built with React, TypeScript & Vite. Brutalist design system with glitch effects, noise overlays, and raw typography.',
+        title: 'Personal Portfolio',
+        description: 'Portfolio website built with React, TypeScript and Vite. Custom design system with modern animations and stylized typography.',
         technologies: ['React', 'TypeScript', 'Vite', 'CSS Modules', 'GSAP'],
-        repoUrl: 'https://github.com/madebyallanbahr',
+        repoUrl: 'https://github.com/madebyallanbahr/portfolio',
         featured: true,
       },
       {
-        title: 'Exercises JS',
-        description: 'Collection of JavaScript exercises for learning and leveling up JS skills. Covers fundamentals, DOM manipulation, and algorithmic thinking.',
+        title: 'JavaScript Exercises',
+        description: 'A collection of practical JavaScript exercises covering language fundamentals, DOM manipulation, and programming logic.',
         technologies: ['JavaScript'],
         repoUrl: 'https://github.com/madebyallanbahr/exercises-js',
       },
@@ -114,13 +114,13 @@ export const en: Translations = {
     email: 'EMAIL',
   },
   footer: {
-    builtWith: 'BUILT WITH RAGE & REACT',
+    builtWith: 'BUILT WITH REACT & TYPESCRIPT',
   },
   marquees: {
-    about: 'ABOUT * SOFTWARE DEVELOPER * SECURITY CHAMPION * BACKEND',
-    experience: 'EXPERIENCE * CAREER * WORK * MELHOR ENVIO',
-    projects: 'PROJECTS * CODE * BUILD * SHIP',
-    education: 'EDUCATION * LEARNING * GROWTH * KNOWLEDGE',
-    contact: "LET'S BUILD SOMETHING * GET IN TOUCH * HIRE ME",
+    about: 'ABOUT * SOFTWARE DEVELOPER * SECURITY CHAMPION * BACK-END',
+    experience: 'EXPERIENCE * CAREER * TRAJECTORY * MELHOR ENVIO',
+    projects: 'PROJECTS * DEVELOPMENT * SOLUTIONS * CODE',
+    education: 'EDUCATION * CERTIFICATIONS * CONTINUOUS LEARNING',
+    contact: 'GET IN TOUCH * OPPORTUNITIES * COLLABORATION',
   },
 }
