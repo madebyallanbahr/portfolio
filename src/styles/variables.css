@@ -1,0 +1,72 @@
+:root {
+  /* === CORE COLORS === */
+  --color-bg-primary: #0A0A0A;
+  --color-bg-secondary: #111111;
+  --color-bg-invert: #F5F5F5;
+  --color-text-primary: #F5F5F5;
+  --color-text-secondary: #888888;
+  --color-text-invert: #0A0A0A;
+
+  /* === ACCENT === */
+  --color-accent: #FF3B3B;
+  --color-accent-alt: #00FF88;
+  --color-glitch-r: #FF0000;
+  --color-glitch-g: #00FF00;
+  --color-glitch-b: #0000FF;
+
+  /* === BORDERS === */
+  --color-border-hard: #F5F5F5;
+  --color-border-subtle: #222222;
+  --color-border-accent: #FF3B3B;
+
+  /* === TYPOGRAPHY === */
+  --font-display: 'Space Mono', 'Courier New', monospace;
+  --font-mono: 'Space Mono', 'Courier New', monospace;
+  --font-code: 'JetBrains Mono', monospace;
+
+  /* === FONT SIZES === */
+  --font-size-xs: 0.6875rem;
+  --font-size-sm: 0.8125rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.25rem;
+  --font-size-xl: 1.75rem;
+  --font-size-2xl: 2.5rem;
+  --font-size-3xl: 4rem;
+  --font-size-hero: clamp(4rem, 12vw, 12rem);
+
+  /* === TRACKING === */
+  --tracking-tight: -0.04em;
+  --tracking-normal: 0em;
+  --tracking-wide: 0.08em;
+  --tracking-ultra: 0.15em;
+
+  /* === SPACING === */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 2rem;
+  --space-xl: 4rem;
+  --space-2xl: 8rem;
+
+  /* === CONTAINER === */
+  --container-max: 1400px;
+  --container-padding: clamp(1rem, 4vw, 4rem);
+
+  /* === BORDERS === */
+  --border-thin: 1px solid var(--color-border-subtle);
+  --border-brutal: 3px solid var(--color-border-hard);
+  --border-heavy: 5px solid var(--color-border-hard);
+  --border-accent: 3px solid var(--color-border-accent);
+
+  /* === SHADOWS — always flat === */
+  --shadow-brutal: 8px 8px 0px var(--color-border-hard);
+  --shadow-brutal-sm: 4px 4px 0px var(--color-border-hard);
+  --shadow-brutal-lg: 12px 12px 0px var(--color-border-hard);
+  --shadow-accent: 8px 8px 0px var(--color-accent);
+  --shadow-hover: 12px 12px 0px var(--color-accent);
+
+  /* === TRANSITIONS === */
+  --ease-brutal: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-fast: 150ms;
+  --duration-normal: 300ms;
+}

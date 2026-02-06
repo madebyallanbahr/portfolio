@@ -1,0 +1,45 @@
+.marquee {
+  overflow: hidden;
+  white-space: nowrap;
+  padding: var(--space-md) 0;
+  border-top: var(--border-thin);
+  border-bottom: var(--border-thin);
+  background: var(--color-bg-secondary);
+}
+
+.track {
+  display: inline-flex;
+  animation: marquee 40s linear infinite;
+}
+
+.reverse .track,
+.track.reverse {
+  animation-name: marquee-reverse;
+}
+
+.content {
+  font-family: var(--font-mono);
+  font-size: var(--font-size-2xl);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-ultra);
+  color: var(--color-text-secondary);
+  padding-right: var(--space-md);
+  flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+  .marquee {
+    padding: var(--space-sm) 0;
+  }
+
+  .content {
+    font-size: var(--font-size-lg);
+  }
+}
+
+@media (max-width: 480px) {
+  .content {
+    font-size: var(--font-size-base);
+  }
+}

@@ -1,0 +1,215 @@
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  background: rgba(10, 10, 10, 0.95);
+  backdrop-filter: blur(4px);
+  border-bottom: var(--border-thin);
+}
+
+.inner {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: var(--space-md) var(--container-padding);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-family: var(--font-mono);
+  font-size: var(--font-size-xl);
+  font-weight: 700;
+  text-decoration: none;
+  letter-spacing: var(--tracking-tight);
+}
+
+.accent {
+  color: var(--color-accent);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: var(--space-lg);
+}
+
+.link {
+  font-family: var(--font-mono);
+  font-size: var(--font-size-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-wide);
+  text-decoration: none;
+  color: var(--color-text-secondary);
+  padding-bottom: 2px;
+  border-bottom: 2px solid transparent;
+  transition: color var(--duration-fast), border-color var(--duration-fast);
+}
+
+.link:hover {
+  color: var(--color-text-primary);
+}
+
+.link.active {
+  color: var(--color-text-primary);
+  border-bottom-color: var(--color-accent);
+}
+
+.cvBtn {
+  font-size: var(--font-size-xs) !important;
+  padding: var(--space-xs) var(--space-md) !important;
+}
+
+/* LANGUAGE TOGGLE */
+.langToggle,
+.langToggleMobile {
+  font-family: var(--font-code);
+  font-size: var(--font-size-xs);
+  font-weight: 700;
+  letter-spacing: var(--tracking-ultra);
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+  background: transparent;
+  border: 1px solid var(--color-text-secondary);
+  padding: 2px 10px;
+  cursor: none;
+  transition: color var(--duration-fast), border-color var(--duration-fast), background var(--duration-fast);
+}
+
+.langToggle:hover,
+.langToggleMobile:hover {
+  color: var(--color-accent);
+  border-color: var(--color-accent);
+}
+
+.mobileActions {
+  display: none;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+/* HAMBURGER */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 6px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: var(--space-xs);
+  z-index: 1001;
+}
+
+.hamburger span {
+  display: block;
+  width: 28px;
+  height: 3px;
+  background: var(--color-text-primary);
+  transition: transform var(--duration-fast), opacity var(--duration-fast);
+}
+
+.hamburger.open span:nth-child(1) {
+  transform: rotate(45deg) translate(6px, 6px);
+}
+
+.hamburger.open span:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.open span:nth-child(3) {
+  transform: rotate(-45deg) translate(7px, -7px);
+}
+
+@media (pointer: coarse) {
+  .langToggle,
+  .langToggleMobile {
+    cursor: pointer;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    background: rgba(10, 10, 10, 0.98);
+  }
+
+  .langToggle {
+    display: none;
+  }
+
+  .mobileActions {
+    display: flex;
+  }
+
+  .hamburger {
+    display: flex;
+    padding: var(--space-sm);
+    min-width: 44px;
+    min-height: 44px;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .langToggleMobile {
+    min-width: 44px;
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100vw;
+    height: 100vh;
+    height: 100dvh;
+    background: #0A0A0A;
+    z-index: 999;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: var(--space-xl);
+    transform: translateX(100%);
+    transition: transform var(--duration-normal) var(--ease-brutal);
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .nav.open {
+    transform: translateX(0);
+  }
+
+  .link {
+    font-size: var(--font-size-xl);
+    padding: var(--space-sm) var(--space-md);
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+  }
+
+  .cvBtn {
+    font-size: var(--font-size-sm) !important;
+    padding: var(--space-md) var(--space-xl) !important;
+    min-height: 48px;
+  }
+}
+
+@media (max-width: 480px) {
+  .inner {
+    padding: var(--space-sm) var(--container-padding);
+  }
+
+  .logo {
+    font-size: var(--font-size-lg);
+  }
+
+  .link {
+    font-size: var(--font-size-lg);
+  }
+}

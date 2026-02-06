@@ -1,0 +1,83 @@
+/* === GLITCH KEYFRAMES === */
+@keyframes glitch-1 {
+  0% { clip-path: inset(40% 0 61% 0); transform: translate(-2px, 2px); }
+  10% { clip-path: inset(92% 0 1% 0); transform: translate(1px, -1px); }
+  20% { clip-path: inset(43% 0 1% 0); transform: translate(-1px, 3px); }
+  30% { clip-path: inset(25% 0 58% 0); transform: translate(2px, 1px); }
+  40% { clip-path: inset(54% 0 7% 0); transform: translate(-3px, -2px); }
+  50% { clip-path: inset(58% 0 43% 0); transform: translate(1px, 2px); }
+  60% { clip-path: inset(6% 0 66% 0); transform: translate(3px, -1px); }
+  70% { clip-path: inset(75% 0 20% 0); transform: translate(-2px, -3px); }
+  80% { clip-path: inset(0% 0 72% 0); transform: translate(1px, 1px); }
+  90% { clip-path: inset(48% 0 14% 0); transform: translate(-1px, 2px); }
+  100% { clip-path: inset(36% 0 50% 0); transform: translate(2px, -2px); }
+}
+
+@keyframes glitch-2 {
+  0% { clip-path: inset(65% 0 13% 0); transform: translate(2px, -1px); }
+  10% { clip-path: inset(15% 0 52% 0); transform: translate(-3px, 2px); }
+  20% { clip-path: inset(79% 0 2% 0); transform: translate(1px, -3px); }
+  30% { clip-path: inset(10% 0 75% 0); transform: translate(-2px, 1px); }
+  40% { clip-path: inset(33% 0 20% 0); transform: translate(3px, 2px); }
+  50% { clip-path: inset(85% 0 5% 0); transform: translate(-1px, -2px); }
+  60% { clip-path: inset(20% 0 40% 0); transform: translate(2px, 3px); }
+  70% { clip-path: inset(50% 0 30% 0); transform: translate(-3px, -1px); }
+  80% { clip-path: inset(70% 0 15% 0); transform: translate(1px, 2px); }
+  90% { clip-path: inset(5% 0 60% 0); transform: translate(-2px, -3px); }
+  100% { clip-path: inset(45% 0 25% 0); transform: translate(3px, 1px); }
+}
+
+/* === NOISE === */
+@keyframes noise {
+  0%, 100% { transform: translate(0, 0); }
+  10% { transform: translate(-5%, -10%); }
+  20% { transform: translate(-15%, 5%); }
+  30% { transform: translate(7%, -25%); }
+  40% { transform: translate(-5%, 25%); }
+  50% { transform: translate(-15%, 10%); }
+  60% { transform: translate(15%, 0%); }
+  70% { transform: translate(0%, 15%); }
+  80% { transform: translate(3%, 35%); }
+  90% { transform: translate(-10%, 10%); }
+}
+
+/* === MARQUEE === */
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+@keyframes marquee-reverse {
+  0% { transform: translateX(-50%); }
+  100% { transform: translateX(0); }
+}
+
+/* === SCROLL INDICATOR === */
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(10px); }
+}
+
+/* === REVEAL === */
+@keyframes reveal-up {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* === SCANLINE MOVE === */
+@keyframes scanline {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(100%); }
+}
+
+/* === CURSOR PULSE === */
+@keyframes cursor-pulse {
+  0%, 100% { transform: translate(-50%, -50%) scale(1); }
+  50% { transform: translate(-50%, -50%) scale(1.5); }
+}

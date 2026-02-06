@@ -1,0 +1,42 @@
+.dot {
+  position: fixed;
+  width: 6px;
+  height: 6px;
+  background: var(--color-accent);
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  z-index: 10001;
+  transition: width 0.15s, height 0.15s, background 0.15s;
+}
+
+.outline {
+  position: fixed;
+  width: 32px;
+  height: 32px;
+  border: 2px solid var(--color-text-primary);
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  z-index: 10000;
+  transition: width 0.25s var(--ease-brutal),
+              height 0.25s var(--ease-brutal),
+              border-color 0.15s;
+}
+
+.dot.hover {
+  width: 12px;
+  height: 12px;
+  background: var(--color-accent);
+}
+
+.outline.hover {
+  width: 48px;
+  height: 48px;
+  border-color: var(--color-accent);
+}
+
+@media (pointer: coarse) {
+  .dot,
+  .outline {
+    display: none;
+  }
+}
